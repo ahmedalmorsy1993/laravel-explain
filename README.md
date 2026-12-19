@@ -33,7 +33,7 @@ Your editor already shows method *signatures*. Laravel Explain shows **what the 
 
 ## Contributing
 
-Missing a method? Found an explanation that could be clearer? Entries are plain JavaScript objects — adding one takes a minute and **no build step**. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Missing a method? Found an explanation that could be clearer? Entries are plain JavaScript objects — adding one takes a minute and **no build step**. See [CONTRIBUTING.md](https://github.com/ahmedalmorsy1993/laravel-explain/blob/main/CONTRIBUTING.md).
 
 ```js
 // data/eloquent.js
@@ -46,4 +46,4 @@ whereColumn: {
 
 ## License
 
-[MIT](LICENSE). Laravel is a trademark of Taylor Otwell. This is a community project and is not affiliated with or endorsed by Laravel.
+[MIT](https://github.com/ahmedalmorsy1993/laravel-explain/blob/main/LICENSE). Laravel is a trademark of Taylor Otwell. This is a community project and is not affiliated with or endorsed by Laravel.
