@@ -6,6 +6,16 @@
 
 Your editor already shows method *signatures*. Laravel Explain shows **what the method does and when to use it** — written for people learning Laravel and for everyone who can't remember whether it was `whereHas` or `withWhereHas`.
 
+## Install
+
+[**Install from the VS Code Marketplace**](https://marketplace.visualstudio.com/items?itemName=ahmedismail.laravel-explain), or from a terminal:
+
+```bash
+code --install-extension ahmedismail.laravel-explain
+```
+
+Works in VS Code 1.80 or newer. It sits alongside Intelephense and the official Laravel extension rather than replacing them.
+
 ## Features
 
 - **Hover explanations** for 450+ of the most-used parts of Laravel:
